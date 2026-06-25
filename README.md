@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Selva 👋
 
-<!--
-**rselva1202/rselva1202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Aspiring AI & Data Science Enthusiast
 
-Here are some ideas to get you started:
+Currently learning:
+- Python
+- Data Analysis
+- Machine Learning
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 2026 Goals
+- Complete 5 AI projects
+- Build a strong GitHub portfolio
+- Get my first AI/Data Science internship
+- Learn Machine Learning fundamentals
+
+## 🛠️ Tech Stack
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Git
+- GitHub
+
+## 📈 Current Focus
+Building AI and Data Science projects while learning industry-standard tools.
+
+## 📍 Location
+Virudhunagar, Tamil Nadu, India

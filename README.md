@@ -1,71 +1,91 @@
-<h1 align="center">Hi 👋, I'm Selva</h1>
-<h3 align="center">🚀 Aspiring AI Engineer | B.Tech Student | Future ML Developer</h3>
+
+# 👋 Hi, I'm Selva
+
+<h3 align="center">🚀 Aspiring AI Engineer | Machine Learning Enthusiast | B.Tech Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Artificial+Intelligence;Machine+Learning;Python+Developer;Always+Learning...&center=true&width=500&height=50">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=76B900&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Artificial+Intelligence;Machine+Learning;Python+Developer;Future+AI+Engineer"/>
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=rselva1202&style=for-the-badge&color=76B900"/>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 🤖 About Me
 
-🎓 B.Tech Student
-
-🤖 Learning Artificial Intelligence & Machine Learning
-
-🐍 Currently learning Python
-
-💡 Interested in AI, Deep Learning & Automation
-
-🌱 Improving my coding skills every day
+- 🎓 Final Year B.Tech Student
+- 🌱 Currently learning Python, AI & Machine Learning
+- 🚀 Goal: Become an AI Engineer
+- 💡 Building projects and improving every day
 
 ---
 
-## 🚀 Tech Stack
+# 💻 Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,git,github,vscode,html,css,linux,docker,tensorflow,pytorch,aws,gcp,azure"/>
+</p>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## 🟢 AI Ecosystem
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+<p align="center">
+<img src="https://cdn.simpleicons.org/nvidia/76B900" width="55"/>
+<img src="https://cdn.simpleicons.org/openai/ffffff" width="55"/>
+<img src="https://cdn.simpleicons.org/google/4285F4" width="55"/>
+<img src="https://cdn.simpleicons.org/microsoft/5E5E5E" width="55"/>
+<img src="https://cdn.simpleicons.org/ibm/1261FE" width="55"/>
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="55"/>
+</p>
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
+# 📊 GitHub Stats
 
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
+![](https://github-readme-stats.vercel.app/api?username=rselva1202&show_icons=true&theme=tokyonight&hide_border=true)
 
----
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=rselva1202&layout=compact&theme=tokyonight&hide_border=true)
 
-## 📊 GitHub Stats
+# 🔥 GitHub Streak
 
-![Stats](https://github-readme-stats.vercel.app/api?username=rselva1202&show_icons=true&theme=tokyonight)
+![](https://streak-stats.demolab.com?user=rselva1202&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rselva1202&layout=compact&theme=tokyonight)
+# 🏆 GitHub Trophies
 
----
+![](https://github-profile-trophy.vercel.app/?username=rselva1202&theme=algolia&no-frame=true)
 
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=rselva1202&theme=tokyonight)
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=rselva1202&theme=tokyonight)
-
----
-
-## 📈 Contribution Graph
+# 📈 Contribution Graph
 
 ![](https://github-readme-activity-graph.vercel.app/graph?username=rselva1202&theme=tokyo-night)
 
----
+# 🐍 Contribution Snake
 
-## 📫 Connect with Me
+> After creating this profile, enable GitHub Actions and use Platane/snk to generate the snake animation.
 
-📧 Email: rselva1204@gmail.com
+# 🎯 2026 Roadmap
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+- ✅ Git & GitHub
+- 🔄 Python
+- ⏳ Data Structures
+- ⏳ Machine Learning
+- ⏳ Deep Learning
+- ⏳ Computer Vision
+- ⏳ NLP
+- ⏳ Generative AI
+- ⏳ MLOps
+
+# 📜 Certifications
+
+- NVIDIA – Getting Started with AI
+- Google AI Essentials
+- Microsoft Azure AI Fundamentals
+- IBM Machine Learning
+
+(Add only the ones you actually complete.)
+
+# 📫 Connect
+
+- LinkedIn: Add your profile
+- Email: Add your email
 
 ---
 

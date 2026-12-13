@@ -20,6 +20,8 @@
 <a href="https://github.com/rselva1202?tab=followers"><img src="https://img.shields.io/github/followers/rselva1202?label=FOLLOWERS&style=for-the-badge&color=1a0000&logo=github" /></a>
 <img src="https://komarev.com/ghpvc/?username=rselva1202&label=PROFILE%20VIEWS&color=660000&style=for-the-badge" />
 
+<img src="assets/particles.svg" width="100%" />
+
 </div>
 
 ---
@@ -66,6 +68,8 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 **Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
+
+<img src="assets/particles.svg" width="100%" />
 
 </div>
 

@@ -43,7 +43,7 @@ jobs:
                   im.seek(im.tell() + 1)
           except EOFError:
               pass
-          frames[0].save('game.gif', save_all=True, append_images=frames[1:], duration=im.info.get('duration', 25), loop=0)
+          frames[0].save('game.gif', save_all=True, append_images=frames[1:], duration=50, loop=0)
           PY
       - name: Commit game
         run: |

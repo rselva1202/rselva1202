@@ -24,7 +24,7 @@
 
 ---
 
-## 👨‍💻 About Me
+![About Me](assets/heading-about.svg)
 
 I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering College, Tirunelveli, and a **full-stack web developer** who builds products that solve real-world problems.
 
@@ -35,7 +35,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-## 🚀 Featured Projects
+![Featured Projects](assets/heading-projects.svg)
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -47,7 +47,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-## 🛠️ Tech Stack
+![Tech Stack](assets/heading-stack.svg)
 
 <div align="center">
 
@@ -71,7 +71,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-## 📊 GitHub Stats
+![GitHub Stats](assets/heading-stats.svg)
 
 <div align="center">
 
@@ -86,7 +86,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-## 🚀 Contribution Space Shooter
+![Contribution Space Shooter](assets/heading-shooter.svg)
 
 <div align="center">
 
@@ -96,7 +96,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-## 📫 Let's Connect
+![Let's Connect](assets/heading-connect.svg)
 
 <div align="center">
 

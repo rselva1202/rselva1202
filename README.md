@@ -24,7 +24,7 @@
 
 ---
 
-![About Me](assets/heading-about-red.svg)
+![About Me](assets/heading-about-red2.svg)
 
 I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering College, Tirunelveli, and a **full-stack web developer** who builds products that solve real-world problems.
 
@@ -35,7 +35,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![Featured Projects](assets/heading-projects-red.svg)
+![Featured Projects](assets/heading-projects-red2.svg)
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -47,7 +47,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![Tech Stack](assets/heading-stack-red.svg)
+![Tech Stack](assets/heading-stack-red2.svg)
 
 <div align="center">
 
@@ -71,7 +71,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![GitHub Stats](assets/heading-stats-red.svg)
+![GitHub Stats](assets/heading-stats-red2.svg)
 
 <div align="center">
 
@@ -86,7 +86,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![Contribution Space Shooter](assets/heading-shooter-red.svg)
+![Contribution Space Shooter](assets/heading-shooter-red2.svg)
 
 <div align="center">
 
@@ -96,7 +96,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![Let's Connect](assets/heading-connect-red.svg)
+![Let's Connect](assets/heading-connect-red2.svg)
 
 <div align="center">
 

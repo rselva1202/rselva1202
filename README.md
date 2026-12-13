@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-stranger2.svg" width="100%" />
+<img src="assets/header-oneline.svg" width="100%" />
 
 <a href="https://rselva-portfolio.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=FF2222&center=true&vCenter=true&width=720&lines=I+build+full-stack+web+apps+with+React+%2B+Flask;Turning+real-world+problems+into+working+products;Open+to+Web+%2F+Full-Stack+internships" alt="Typing intro" />

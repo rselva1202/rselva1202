@@ -94,7 +94,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 <div align="center">
 
-<img alt="github contribution space shooter game" src="https://raw.githubusercontent.com/rselva1202/rselva1202/main/game.gif" width="100%" />
+<img alt="github contribution space shooter game" src="https://raw.githubusercontent.com/rselva1202/rselva1202/main/game.gif?v=red2" width="100%" />
 
 </div>
 

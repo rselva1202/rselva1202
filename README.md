@@ -100,6 +100,16 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
+## 🚀 Contribution Space Shooter
+
+<div align="center">
+
+<img alt="github contribution space shooter game" src="https://raw.githubusercontent.com/rselva1202/rselva1202/main/game.gif" width="100%" />
+
+</div>
+
+---
+
 ## 📫 Let's Connect
 
 <div align="center">

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-stranger.svg" width="100%" />
+<img src="assets/header-stranger2.svg" width="100%" />
 
 <a href="https://rselva-portfolio.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=FF2222&center=true&vCenter=true&width=720&lines=I+build+full-stack+web+apps+with+React+%2B+Flask;Turning+real-world+problems+into+working+products;Open+to+Web+%2F+Full-Stack+internships" alt="Typing intro" />
@@ -24,7 +24,7 @@
 
 ---
 
-![About Me](assets/heading-about-red2.svg)
+![About Me](assets/heading-about-red3.svg)
 
 I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering College, Tirunelveli, and a **full-stack web developer** who builds products that solve real-world problems.
 
@@ -35,7 +35,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![Featured Projects](assets/heading-projects-red2.svg)
+![Featured Projects](assets/heading-projects-red3.svg)
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -47,7 +47,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![Tech Stack](assets/heading-stack-red2.svg)
+![Tech Stack](assets/heading-stack-red3.svg)
 
 <div align="center">
 
@@ -71,7 +71,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![GitHub Stats](assets/heading-stats-red2.svg)
+![GitHub Stats](assets/heading-stats-red3.svg)
 
 <div align="center">
 
@@ -86,7 +86,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![Contribution Space Shooter](assets/heading-shooter-red2.svg)
+![Contribution Space Shooter](assets/heading-shooter-red3.svg)
 
 <div align="center">
 
@@ -96,7 +96,7 @@ I'm a **2nd-year B.E. Computer Science** student at Francis Xavier Engineering C
 
 ---
 
-![Let's Connect](assets/heading-connect-red2.svg)
+![Let's Connect](assets/heading-connect-red3.svg)
 
 <div align="center">
 
